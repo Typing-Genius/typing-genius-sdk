@@ -1,0 +1,14 @@
+{
+    "code": "global",
+    "name": "Typing Genius Content",
+    "version": "1.0.0",
+    "lastUpdated": "2026-01-10",
+    "languages": [
+        "en",
+        "kg",
+        "ru",
+        "kz",
+        "uz"
+    ],
+    "description": "Open source typing test content library for multiple languages"
+}

@@ -1,0 +1,16 @@
+{
+    "code": "kg",
+    "name": "Кыргызча",
+    "nameEnglish": "Kyrgyz",
+    "keyboard": "kyrgyz",
+    "contributors": [],
+    "availableContent": {
+        "quotes": true,
+        "words": {
+            "easy": true,
+            "medium": true,
+            "hard": true,
+            "byLength": []
+        }
+    }
+}

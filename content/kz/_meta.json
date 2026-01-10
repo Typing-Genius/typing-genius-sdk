@@ -1,0 +1,18 @@
+{
+    "code": "kz",
+    "name": "Қазақша",
+    "nameEnglish": "Kazakh",
+    "keyboard": "kazakh",
+    "contributors": [],
+    "availableContent": {
+        "quotes": false,
+        "words": {
+            "easy": false,
+            "medium": false,
+            "hard": false,
+            "byLength": []
+        }
+    },
+    "status": "needs-contribution",
+    "note": "This language needs contributors! See CONTRIBUTING.md for how to add content."
+}

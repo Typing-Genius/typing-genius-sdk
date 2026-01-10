@@ -1,0 +1,79 @@
+{
+  "name": "typing-genius-sdk",
+  "version": "1.0.0",
+  "description": "Open-source typing test content library - quotes, words in multiple languages for typing practice",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./en": {
+      "types": "./dist/languages/en.d.ts",
+      "import": "./dist/languages/en.mjs",
+      "require": "./dist/languages/en.js"
+    },
+    "./kg": {
+      "types": "./dist/languages/kg.d.ts",
+      "import": "./dist/languages/kg.mjs",
+      "require": "./dist/languages/kg.js"
+    },
+    "./ru": {
+      "types": "./dist/languages/ru.d.ts",
+      "import": "./dist/languages/ru.mjs",
+      "require": "./dist/languages/ru.js"
+    },
+    "./kz": {
+      "types": "./dist/languages/kz.d.ts",
+      "import": "./dist/languages/kz.mjs",
+      "require": "./dist/languages/kz.js"
+    },
+    "./uz": {
+      "types": "./dist/languages/uz.d.ts",
+      "import": "./dist/languages/uz.mjs",
+      "require": "./dist/languages/uz.js"
+    },
+    "./content/*": "./content/*"
+  },
+  "files": [
+    "dist",
+    "content"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/languages/*.ts --format cjs,esm --dts --clean --splitting",
+    "validate": "node scripts/validate.js",
+    "test": "vitest run",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run validate && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Typing-Genius/typing-genius-sdk.git"
+  },
+  "keywords": [
+    "typing",
+    "typing-test",
+    "typing-practice",
+    "quotes",
+    "words",
+    "multilingual",
+    "kyrgyz",
+    "russian",
+    "english",
+    "keyboard-practice"
+  ],
+  "author": "Typing Genius",
+  "license": "MIT",
+  "devDependencies": {
+    "ajv": "^8.12.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
